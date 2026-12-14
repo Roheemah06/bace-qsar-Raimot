@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: bace-qsar-Raimot
+message: If you use this work, please cite it.
+type: software
+authors:
+  - name: Olaniyi Raimot Adenike
+abstract: >-
+  A QSAR model predicting pIC50 from molecular
+  structure, built during the CADD bootcamp run by The Insilico Lab.
+keywords:
+  - QSAR
+  - cheminformatics
+  - machine learning
+  - drug discovery
+license: MIT

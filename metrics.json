@@ -1,0 +1,23 @@
+{
+  "project": "bace-qsar-Raimot",
+  "author": "Olaniyi Raimot Adenike",
+  "dataset": "bace",
+  "data_source": "https://raw.githubusercontent.com/deepchem/deepchem/master/datasets/desc_canvas_aug30.csv",
+  "endpoint": "pIC50",
+  "n_compounds": 1522,
+  "n_scaffolds": 743,
+  "lipinski_pass_percent": 56.8,
+  "mean_molecular_weight": 480.1,
+  "features": "Morgan fingerprint, radius 2, 2048 bits",
+  "model": "RandomForestRegressor(n_estimators=150, min_samples_leaf=2)",
+  "random_split_r2": 0.699,
+  "random_split_rmse": 0.724,
+  "random_split_mae": 0.555,
+  "scaffold_split_r2": 0.207,
+  "scaffold_split_rmse": 0.913,
+  "y_scramble_r2": -0.234,
+  "mean_nearest_neighbour_similarity": 0.745,
+  "seed": 42,
+  "rdkit_version": "2026.09.3",
+  "sklearn_version": "1.6.1"
+}
